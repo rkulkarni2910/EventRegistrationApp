@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="nameEditText" type="id" />
+    <item name="emailEditText" type="id" />
+    <item name="eventTypeSpinner" type="id" />
+    <item name="registerButton" type="id" />
+    <item name="errorTextView" type="id" />
+</resources>
